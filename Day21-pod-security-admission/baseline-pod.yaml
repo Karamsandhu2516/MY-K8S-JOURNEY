@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: baseline-nginx
+  namespace: psa-baseline
+spec:
+  containers:
+    - name: nginx
+      image: nginx:1.28
+      ports:
+        - containerPort: 80
