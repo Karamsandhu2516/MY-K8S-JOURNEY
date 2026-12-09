@@ -373,7 +373,8 @@ A real operator would **detect the change and perform the update itself**, with 
 ---
 
 
-![Lab output](output.png)
+![Lab output](images/output.png)
+
 
 ## 15. What a real operator does differently
 
