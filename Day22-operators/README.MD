@@ -370,10 +370,8 @@ This illustrates the purpose of reconciliation: **the Deployment should eventual
 
 A real operator would **detect the change and perform the update itself**, with no manual scaling command.
 
----
-![operators output](images/output.png)
 
-
+![job Output](images/output.png)
 
 
 
