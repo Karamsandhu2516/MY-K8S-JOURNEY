@@ -1,0 +1,8 @@
+apiVersion: apps.example.com/v1
+kind: WebApp
+metadata:
+  name: demo-webapp
+  namespace: default
+spec:
+  image: nginx:1.28
+  replicas: 2
