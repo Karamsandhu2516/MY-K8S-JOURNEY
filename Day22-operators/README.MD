@@ -371,9 +371,10 @@ This illustrates the purpose of reconciliation: **the Deployment should eventual
 A real operator would **detect the change and perform the update itself**, with no manual scaling command.
 
 ---
+![operators output](images/output.png)
 
 
-![Lab output](images/output.png)
+
 
 
 ## 15. What a real operator does differently
